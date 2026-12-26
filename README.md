@@ -1,6 +1,7 @@
-# Three-site retail network in Cisco Packet Tracer
+# Secure Enterprise Network Design | Cisco Packet Tracer
+The project focuses on network segmentation, secure inter-site communication, access control and high availability. I implemented VLANs, site-to-site IPsec VPNs, ACLs, NAT/PAT and a dedicated DMZ.
 
-For my computer networks coursework at NTU KhPI, I designed a network for a retail company with a head office and two branches. If the dedicated link to branch B goes down, can employees still reach the head office over an encrypted connection?
+To evaluate network resilience, I simulated a primary WAN link failure and verified that connectivity was restored automatically through an encrypted backup VPN tunnel.
 
 ![Packet Tracer topology showing the ISP, three sites, the dedicated A–B link and the DMZ](topology.png)
 
